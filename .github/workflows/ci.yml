@@ -23,3 +23,6 @@ jobs:
 
       - name: Run tests
         run: go test -cover ./...
+        
+      - name: Run formatting check
+        run: test -z "$(go fmt ./...)"
